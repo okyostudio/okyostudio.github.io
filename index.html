@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<style>x-dc:not(.ready){visibility:hidden}</style>
 <title>OkyoStudio — відеомонтаж для експертів і брендів</title>
 <meta name="description" content="OkyoStudio: відеомонтаж Reels, TikTok і YouTube для експертів та брендів. Монтаж, субтитри, кольорокорекція, графіка, звук. Video editing for experts and brands.">
 <meta name="theme-color" content="#4A0E17">
@@ -37,7 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
     n.childNodes.forEach((x) => build(x, s, e));
     out.append(e);
   };
-  c.paint = () => { const y = scrollY; const s = c.renderVals(); const f = document.createDocumentFragment(); tpl.forEach((n) => build(n, s, f)); root.replaceChildren(f); scrollTo(0, y); };
+  c.paint = () => { const y = scrollY; const s = c.renderVals(); const f = document.createDocumentFragment(); tpl.forEach((n) => build(n, s, f)); root.replaceChildren(f); root.classList.add('ready'); scrollTo(0, y); };
   window.dc = c;
   c.paint();
 });
